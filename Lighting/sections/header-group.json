@@ -1,0 +1,654 @@
+{
+  "name": "Header group",
+  "type": "header",
+  "sections": {
+    "top_bar_PmhnJM": {
+      "type": "top-bar",
+      "blocks": {
+        "liquid_BcRYDK": {
+          "type": "liquid",
+          "name": "Liquid - HTML",
+          "settings": {
+            "option_type": "liquid",
+            "page": "",
+            "text": "<div class=\"hdt-text-center md:hdt-text-start\">\n<i class=\"fa fa-phone-square\" style=\"color:white;\"> <\/i> OUR PHONE NUMBER: <span style=\"margin-inline-start:10px; border-bottom: 1px solid rgb(var(--color-foreground) \/ 0.3);\">+77 (756) 334 876<\/span>\n<\/div>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "ffamily": "",
+            "text_size": "--",
+            "line_height": "",
+            "font_weight": "normal",
+            "text_color": "hdt-s-text",
+            "font_size_text_lg": 16,
+            "font_size_text": 14,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "topbar_linklist_jnrRPQ": {
+          "type": "_topbar_linklist",
+          "name": "Topbar linklist",
+          "settings": {
+            "show_account": true,
+            "show_cart": true,
+            "show_currencies": false,
+            "show_languages": false,
+            "hdt_show_on_mob": true,
+            "align": "right",
+            "align_mb": "center",
+            "menu": "top-bar",
+            "text_color": "hdt-s-text",
+            "text_size": "--",
+            "font_size_text_lg": 16,
+            "font_size_text": 14,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "liquid_BcRYDK",
+        "topbar_linklist_jnrRPQ"
+      ],
+      "custom_css": [],
+      "name": "Top bar",
+      "settings": {
+        "height": 41,
+        "fontsize": 13,
+        "text_transform": true,
+        "show_line_separator": false,
+        "sc_width": "hdt-w-full | hdt-container",
+        "colors_by_section": true,
+        "color_scheme": "scheme-6",
+        "background_opacity": 1
+      }
+    },
+    "header_center_DWbbYT": {
+      "type": "header-center",
+      "blocks": {
+        "mega_block_html_UJ9DqV": {
+          "type": "_mega_block_html",
+          "name": "Mega Block",
+          "settings": {
+            "is_categories": false,
+            "title": "Home",
+            "mega_width": "full",
+            "mega_position": "bottom",
+            "mega_position_categories": "top",
+            "mega_custom_width": 1200,
+            "html": "",
+            "page": "demos",
+            "colors_by_block": true,
+            "color_scheme": "",
+            "background_opacity": 1
+          },
+          "blocks": {}
+        },
+        "mega_block_column_12_yWXafT": {
+          "type": "_mega_block_column_12",
+          "name": "Mega Block Column(12)",
+          "settings": {
+            "is_categories": false,
+            "title": "Shop",
+            "mega_menu_colors": "",
+            "mega_width": "custom",
+            "mega_position": "center_on_screen",
+            "mega_position_categories": "top",
+            "mega_custom_width": 1600,
+            "item_spacing": 30,
+            "colors_by_block": true,
+            "color_scheme": "scheme-1",
+            "background_opacity": 1
+          },
+          "blocks": {
+            "multi_column_12_zwyy9Q": {
+              "type": "_multi_column_12",
+              "name": "Column 12",
+              "settings": {
+                "column_dk": "12",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "content_position": "auto",
+                "alignment": "left",
+                "rounded": "none",
+                "colors_by_block": false,
+                "color_scheme": "",
+                "background_opacity": 0,
+                "class_custom": ""
+              },
+              "blocks": {
+                "liquid_Wrnthz": {
+                  "type": "liquid",
+                  "name": "Liquid - HTML",
+                  "settings": {
+                    "option_type": "liquid",
+                    "page": "",
+                    "text": "<style>\n.hdt-border-split-end\n{\nwidth: min(90rem,100vw);\nmargin-inline: auto;\n}\n<\/style>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "ffamily": "",
+                    "text_size": "--",
+                    "line_height": "",
+                    "font_weight": "normal",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text": 14,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                },
+                "mega_link_list_4gpQqy": {
+                  "type": "_mega_link-list",
+                  "name": "Mega Link List",
+                  "settings": {
+                    "is_categories": false,
+                    "title": "Shop",
+                    "linklist": ""
+                  },
+                  "blocks": {}
+                },
+                "spacer_Dpy9eg": {
+                  "type": "spacer",
+                  "name": "Spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "row_F8hAMd": {
+                  "type": "row",
+                  "name": "1. Multicolumn",
+                  "settings": {
+                    "col": "hdt-flex-cols-1",
+                    "col_md": "md:hdt-flex-cols-2",
+                    "col_xl": "lg:hdt-flex-cols-4",
+                    "space_items": "x",
+                    "class_custom": "hdt-border-split-end"
+                  },
+                  "blocks": {
+                    "column_hpGXLk": {
+                      "type": "_column",
+                      "settings": {
+                        "color_scheme": "",
+                        "colors_by_block": false,
+                        "class_custom": ""
+                      },
+                      "blocks": {
+                        "liquid_g3ajKW": {
+                          "type": "liquid",
+                          "name": "Liquid - HTML",
+                          "settings": {
+                            "option_type": "liquid",
+                            "page": "",
+                            "text": "<i class=\"fa fa-truck\" style=\"margin-right: 7px;font-size: 14px;\"><\/i>Free Shipping",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "xl",
+                            "line_height": "",
+                            "font_weight": "semibold",
+                            "text_color": "hdt-s-text",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_cgxnwb": {
+                          "type": "text",
+                          "name": "Text",
+                          "settings": {
+                            "text": "<p>Free for $50+ orders<\/p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "--",
+                            "line_height": "",
+                            "font_weight": "normal",
+                            "text_color": "hdt-text-secondary",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "liquid_g3ajKW",
+                        "text_cgxnwb"
+                      ]
+                    },
+                    "column_nRyfh6": {
+                      "type": "_column",
+                      "settings": {
+                        "color_scheme": "",
+                        "colors_by_block": false,
+                        "class_custom": ""
+                      },
+                      "blocks": {
+                        "liquid_RqdcFD": {
+                          "type": "liquid",
+                          "name": "Liquid - HTML",
+                          "settings": {
+                            "option_type": "liquid",
+                            "page": "",
+                            "text": "<i class=\"fa fa-phone\" style=\"margin-right: 7px;font-size: 14px;\"><\/i>Buyer Support",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "xl",
+                            "line_height": "",
+                            "font_weight": "semibold",
+                            "text_color": "hdt-s-text",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_EVNpWW": {
+                          "type": "text",
+                          "name": "Text",
+                          "settings": {
+                            "text": "<p>Get in touch 24\/7<\/p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "--",
+                            "line_height": "",
+                            "font_weight": "normal",
+                            "text_color": "hdt-text-secondary",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "liquid_RqdcFD",
+                        "text_EVNpWW"
+                      ]
+                    },
+                    "column_NADzrM": {
+                      "type": "_column",
+                      "settings": {
+                        "color_scheme": "",
+                        "colors_by_block": false,
+                        "class_custom": ""
+                      },
+                      "blocks": {
+                        "liquid_xkQ3J8": {
+                          "type": "liquid",
+                          "name": "Liquid - HTML",
+                          "settings": {
+                            "option_type": "liquid",
+                            "page": "",
+                            "text": "<i class=\"fa fa-shield\" style=\"margin-right: 7px;font-size: 14px;\"><\/i>Total Security",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "xl",
+                            "line_height": "",
+                            "font_weight": "semibold",
+                            "text_color": "hdt-s-text",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_K39QD8": {
+                          "type": "text",
+                          "name": "Text",
+                          "settings": {
+                            "text": "<p>Secure checkout<\/p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "--",
+                            "line_height": "",
+                            "font_weight": "normal",
+                            "text_color": "hdt-text-secondary",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "liquid_xkQ3J8",
+                        "text_K39QD8"
+                      ]
+                    },
+                    "column_KyVt6D": {
+                      "type": "_column",
+                      "settings": {
+                        "color_scheme": "",
+                        "colors_by_block": false,
+                        "class_custom": ""
+                      },
+                      "blocks": {
+                        "liquid_qmDqqV": {
+                          "type": "liquid",
+                          "name": "Liquid - HTML",
+                          "settings": {
+                            "option_type": "liquid",
+                            "page": "",
+                            "text": "<i class=\"fa fa-reply\" style=\"margin-right: 7px;font-size: 14px;\"><\/i>RETURN POLICY",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "xl",
+                            "line_height": "",
+                            "font_weight": "semibold",
+                            "text_color": "hdt-s-text",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_xW4Bpa": {
+                          "type": "text",
+                          "name": "Text",
+                          "settings": {
+                            "text": "<p>14 days ago<\/p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "--",
+                            "line_height": "",
+                            "font_weight": "normal",
+                            "text_color": "hdt-text-secondary",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "liquid_qmDqqV",
+                        "text_xW4Bpa"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "column_hpGXLk",
+                    "column_nRyfh6",
+                    "column_NADzrM",
+                    "column_KyVt6D"
+                  ]
+                }
+              },
+              "block_order": [
+                "liquid_Wrnthz",
+                "mega_link_list_4gpQqy",
+                "spacer_Dpy9eg",
+                "row_F8hAMd"
+              ]
+            },
+            "multi_column_12_CBJ6Lc": {
+              "type": "_multi_column_12",
+              "name": "Column 12",
+              "disabled": true,
+              "settings": {
+                "column_dk": "2",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "content_position": "auto",
+                "alignment": "center",
+                "rounded": "none",
+                "colors_by_block": false,
+                "color_scheme": "",
+                "background_opacity": 0,
+                "class_custom": ""
+              },
+              "blocks": {
+                "product_carousel_cXHGNC": {
+                  "type": "product-carousel",
+                  "name": "Product carousel",
+                  "settings": {
+                    "collection": "featured-products",
+                    "products_count": 4,
+                    "product_list": [],
+                    "pr_border": "none",
+                    "col_dk": "1",
+                    "col_tb": "1",
+                    "col_mb": "1",
+                    "col_column": "1",
+                    "space_items": "x",
+                    "pagination": false,
+                    "paginate_pos": "center",
+                    "dis_pagination": 30,
+                    "btn_label": "",
+                    "btn_style": "",
+                    "size": "m",
+                    "btn_fw": "medium",
+                    "rounded": "",
+                    "loop": false,
+                    "hdt_slide_center": false,
+                    "autoplay": 0,
+                    "pauseOnHover": false,
+                    "navUI": false,
+                    "nav_position": "default",
+                    "nav_visible": "always",
+                    "nav_style": "default",
+                    "nav_shape": "default",
+                    "nav_size": "small",
+                    "nav_hide_mobile": false,
+                    "dotUI": true,
+                    "pag_style": "full",
+                    "pag_rounded": true,
+                    "pag_space": 10,
+                    "pag_mgt": 10,
+                    "only_show_mobile": false,
+                    "pag_hide_mobile": false
+                  },
+                  "blocks": {
+                    "collection_card-product_carousel": {
+                      "type": "_card-product",
+                      "static": true,
+                      "settings": {
+                        "product": "{{ closest.product }}",
+                        "product_des": "quick",
+                        "image_ratio": "adapt_image",
+                        "image_size": true,
+                        "pr_card_alignment": "left",
+                        "show_vendor": false,
+                        "use_countdown": false
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "product_carousel_cXHGNC"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_12_zwyy9Q",
+            "multi_column_12_CBJ6Lc"
+          ]
+        },
+        "mega_block_dropdown_PNdqJK": {
+          "type": "_mega_block_dropdown",
+          "name": "Dropdown",
+          "settings": {
+            "is_categories": false,
+            "title": "Blog",
+            "mega_position": "bottom",
+            "mega_position_categories": "top",
+            "child_menu": "",
+            "colors_by_block": true,
+            "color_scheme": "",
+            "background_opacity": 1
+          },
+          "blocks": {}
+        },
+        "mega_block_page_XbdQBV": {
+          "type": "_mega_block_page",
+          "name": "Mega Block",
+          "settings": {
+            "is_categories": false,
+            "title": "Pages",
+            "mega_width": "custom",
+            "mega_position": "bottom",
+            "mega_position_categories": "top",
+            "mega_custom_width": 750,
+            "colors_by_block": true,
+            "color_scheme": "",
+            "background_opacity": 1
+          },
+          "blocks": {}
+        },
+        "mega_block_column_12_kVKPA4": {
+          "type": "_mega_block_column_12",
+          "name": "Mega Block Column(12)",
+          "settings": {
+            "is_categories": false,
+            "title": "Features",
+            "mega_menu_colors": "",
+            "mega_width": "custom",
+            "mega_position": "bottom",
+            "mega_position_categories": "top",
+            "mega_custom_width": 1000,
+            "item_spacing": 30,
+            "colors_by_block": true,
+            "color_scheme": "",
+            "background_opacity": 1
+          },
+          "blocks": {
+            "multi_column_12_TFqfjc": {
+              "type": "_multi_column_12",
+              "name": "Column 12",
+              "settings": {
+                "column_dk": "10",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "content_position": "auto",
+                "alignment": "center",
+                "rounded": "none",
+                "colors_by_block": false,
+                "color_scheme": "",
+                "background_opacity": 1,
+                "class_custom": ""
+              },
+              "blocks": {
+                "mega_link_list_CNtKJk": {
+                  "type": "_mega_link-list",
+                  "name": "Mega Link List",
+                  "settings": {
+                    "is_categories": false,
+                    "title": "Features",
+                    "linklist": ""
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "mega_link_list_CNtKJk"
+              ]
+            },
+            "multi_column_12_DiNfw4": {
+              "type": "_multi_column_12",
+              "name": "Column 12",
+              "settings": {
+                "column_dk": "2",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "content_position": "auto",
+                "alignment": "center",
+                "rounded": "none",
+                "background_image": "shopify:\/\/shop_images\/menu-baner-1.jpg",
+                "colors_by_block": false,
+                "color_scheme": "",
+                "background_opacity": 1,
+                "class_custom": "banner-expan"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "multi_column_12_TFqfjc",
+            "multi_column_12_DiNfw4"
+          ]
+        },
+        "menu_mobile": {
+          "type": "_menu_mobile",
+          "static": true,
+          "settings": {
+            "main_menu_mobile": "",
+            "menu_categories": "",
+            "only_click_icon": false,
+            "header_mobile_colors": "scheme-1",
+            "note_mobile": "<span class=\"hdt-inline-flex hdt-text-base\" style=\"margin-bottom: 10px\">Need help ? <\/span><span class=\"hdt-flex hdt-flex-col hdt-text-base\" style=\"line-height: 24px;\"><span>Email: <b>info@fashionshop.com<\/b><\/span><span>Phone: <b>(212) 555-1234<\/b><\/span><\/span>"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "mega_block_html_UJ9DqV",
+        "mega_block_column_12_yWXafT",
+        "mega_block_dropdown_PNdqJK",
+        "mega_block_page_XbdQBV",
+        "mega_block_column_12_kVKPA4"
+      ],
+      "custom_css": [
+        "[data-header-height] {font-size: 1.3rem;}"
+      ],
+      "name": "Header Center",
+      "settings": {
+        "sc_width": "hdt-w-full | hdt-container",
+        "header_height": 85,
+        "logo": "shopify:\/\/shop_images\/white-logo-basel.svg",
+        "logo_width": 195,
+        "header_colors": "scheme-7a951462-4bb6-463c-8f8b-ae4d81ea04ce",
+        "content_left_box": "welcome_text",
+        "other_main_header_content": "<div class=\"hdt-flex hdt-align-center\" style=\"gap: 50px\">\n   <div class=\"hdt-flex hdt-align-center\" style=\"gap: 10px\">\n      <div class=\"info-box-icon\">\n         <img width=\"32\" height=\"32\" src=\"https:\/\/basel-cec2.kxcdn.com\/basel\/wp-content\/uploads\/2015\/08\/clock-lighting.png\" class=\"info-icon\" alt=\"\">\n      <\/div>\n      <div class=\"info-box-inner\">\n         <p style=\"margin-bottom: 0px;\"><strong>05:00 – 20:00<\/strong><\/p>\n         <p style=\"margin-bottom: 0;\" class=\"hdt-text-secondary\">Monday to Friday<\/p>\n      <\/div>\n   <\/div>\n\n   <div class=\"hdt-flex hdt-align-center\" style=\"gap: 10px\">\n      <div class=\"info-box-icon\">\n         <img width=\"32\" height=\"32\" src=\"https:\/\/basel-cec2.kxcdn.com\/basel\/wp-content\/uploads\/2015\/08\/location-marker-lighting.png\" class=\"info-icon image-1 attachment-full\" alt=\"\">\n      <\/div>\n      <div class=\"info-box-inner\">\n         <p style=\"margin-bottom: 0px;\"><strong>Grand Palais<\/strong><\/p>\n         <p style=\"margin-bottom: 0;\" class=\"hdt-text-secondary\">Paris, LP 10231<\/p>\n      <\/div>\n   <\/div>\n<\/div>",
+        "header_bottom_height": 60,
+        "header_border": "top_bottom",
+        "header_bottom_colors": "scheme-7a951462-4bb6-463c-8f8b-ae4d81ea04ce",
+        "main_menu": "",
+        "lazy_mn": true,
+        "menu_position": "center",
+        "menu_size": "base",
+        "menu_weight": "normal",
+        "text_transform": true,
+        "dropdown_arrow": true,
+        "spacing_nav": 30,
+        "open_event": "hover",
+        "h_icon": "basel",
+        "hover_icon": "2",
+        "enabled_search": true,
+        "type_user": "text",
+        "enabled_wishlist": true,
+        "enabled_cart": true,
+        "cart_des": "5",
+        "logo_width_mb": 165,
+        "header_height_mb": 60,
+        "header_transparent": false,
+        "header_transparent_colors": "",
+        "background_opacity_transparent": 0,
+        "header_space_top": 0,
+        "header_space_top_mobile": 0,
+        "sticky_type": "on_scroll_up",
+        "header_sticky_colors": "scheme-7a951462-4bb6-463c-8f8b-ae4d81ea04ce",
+        "background_opacity_sticky": 1,
+        "sticky_glass": false
+      }
+    }
+  },
+  "order": [
+    "top_bar_PmhnJM",
+    "header_center_DWbbYT"
+  ]
+}
