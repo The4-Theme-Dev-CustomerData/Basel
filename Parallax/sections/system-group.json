@@ -1,0 +1,226 @@
+{
+  "name": "System Group",
+  "type": "custom.system",
+  "sections": {
+    "cart-drawer": {
+      "type": "cart-drawer",
+      "blocks": {
+        "subtotal_6cFGEG": {
+          "type": "subtotal",
+          "settings": {}
+        },
+        "tax_jR7Rjb": {
+          "type": "tax",
+          "settings": {
+            "url": ""
+          }
+        },
+        "agree_BGHPQ9": {
+          "type": "agree",
+          "settings": {
+            "content": "I agree with the terms and conditions"
+          }
+        },
+        "btn_cart_6D7EpG": {
+          "type": "btn_cart",
+          "settings": {
+            "ffamily": "",
+            "btn_style": "",
+            "boder_hover": false,
+            "size": "xl",
+            "text_size": "hdt-text-lg",
+            "font_weight": "normal",
+            "rounded": "",
+            "padding_btn": 30,
+            "min_width_btn": 100,
+            "min_width_dt_btn": 100,
+            "min_height_btn": 40
+          }
+        },
+        "btn_checkout_ATTXxj": {
+          "type": "btn_checkout",
+          "settings": {
+            "ffamily": "",
+            "btn_style": "hdt-btn-accent",
+            "boder_hover": false,
+            "size": "xl",
+            "text_size": "hdt-text-lg",
+            "font_weight": "normal",
+            "rounded": "",
+            "padding_btn": 30,
+            "min_width_btn": 100,
+            "min_width_dt_btn": 100,
+            "min_height_btn": 40
+          }
+        }
+      },
+      "block_order": [
+        "subtotal_6cFGEG",
+        "tax_jR7Rjb",
+        "agree_BGHPQ9",
+        "btn_cart_6D7EpG",
+        "btn_checkout_ATTXxj"
+      ],
+      "settings": {
+        "colors_by_section": false,
+        "color_scheme": "",
+        "show_free_shipping_bar": true,
+        "show_cart_note": true,
+        "show_gift_wrap": true,
+        "show_shipping_estimator": true,
+        "show_cart_discount": true,
+        "discount_error_message": "Enter discount code",
+        "show_cart_complementary": true,
+        "heading": "Pairs well with",
+        "product_list": [],
+        "replaces_products_selected": true,
+        "limit": 5
+      }
+    },
+    "newsletter-popup": {
+      "type": "newsletter-popup",
+      "blocks": {
+        "liquid_TRikYK": {
+          "type": "liquid",
+          "name": "Liquid\/HTML",
+          "settings": {
+            "option_type": "liquid",
+            "page": "",
+            "text": "<p>HEY YOU, SIGN UP AND<br>CONNECT TO<span class=\"hdt-text-primary\"> BASEL &amp; CO.<\/span><\/p>",
+            "html": "<hdt-font-1>Share information about your brand with your customers.<\/hdt-font-1> <hdt-font-2>Describe a product, make announcements, or welcome customers to your store.<\/hdt-font-2>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "ffamily": "",
+            "text_size": "custom",
+            "line_height": "hdt-lh-1-2",
+            "font_weight": "bold",
+            "text_color": "",
+            "font_size_text_lg": 28,
+            "font_size_text": 18,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_QB3CyK": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 16,
+            "space_md": 16,
+            "space": 16
+          },
+          "blocks": {}
+        },
+        "text_i8UrYa": {
+          "type": "text",
+          "name": "Text",
+          "settings": {
+            "text": "<p>Be the first to learn about our latest trends<br\/>and get exclusive offers.<\/p>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "ffamily": "",
+            "text_size": "lg",
+            "line_height": "",
+            "font_weight": "normal",
+            "text_color": "hdt-text-secondary",
+            "text_custom_color": "#000000",
+            "font_size_text_lg": 16,
+            "font_size_text": 14,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_bLGpep": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 16,
+            "space_md": 16,
+            "space": 16
+          },
+          "blocks": {}
+        },
+        "newsletter_c88UyC": {
+          "type": "_newsletter",
+          "name": "Newsletter",
+          "settings": {
+            "color_scheme": "",
+            "alignment": "left",
+            "button_lb": "Subscribe",
+            "ffamily": "",
+            "btn_style": "",
+            "boder_hover": false,
+            "size": "m",
+            "text_size": "hdt-text-base",
+            "font_weight": "normal",
+            "rounded": "",
+            "padding_btn": 30,
+            "min_width_btn": 100,
+            "min_width_dt_btn": 100,
+            "min_height_btn": 40,
+            "agree_form": false,
+            "content": "I agree with the terms and conditions"
+          },
+          "blocks": {}
+        },
+        "popup-button": {
+          "type": "_newsletter_button",
+          "static": true,
+          "settings": {
+            "label": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "liquid_TRikYK",
+        "spacer_QB3CyK",
+        "text_i8UrYa",
+        "spacer_bLGpep",
+        "newsletter_c88UyC"
+      ],
+      "settings": {
+        "colors_by_section": false,
+        "color_scheme": "",
+        "image": "shopify:\/\/shop_images\/news-later-popap.jpg",
+        "direction": "hor",
+        "after": "scroll",
+        "time_delay": 2,
+        "scroll_delay": 800,
+        "day_next": 7
+      }
+    },
+    "cookies_9rHQ3G": {
+      "type": "cookies",
+      "name": "🍪 Cookies Banner",
+      "settings": {
+        "colors_by_section": true,
+        "color_scheme": "scheme-2",
+        "show": "2",
+        "text": "We use cookies to improve your experience on our website. By browsing this website, you agree to our use of cookies.",
+        "accept": "Accept",
+        "decline": "Decline",
+        "more": "More info",
+        "links": "shopify:\/\/policies\/privacy-policy"
+      }
+    },
+    "back_top_FNcEUA": {
+      "type": "back_top",
+      "name": "Back to top",
+      "settings": {
+        "enable_hidden_mobile": false,
+        "enable_progress_bar": true,
+        "border_cl": "#f5f5f5",
+        "border_cl_active": "#000000"
+      }
+    }
+  },
+  "order": [
+    "cart-drawer",
+    "newsletter-popup",
+    "cookies_9rHQ3G",
+    "back_top_FNcEUA"
+  ]
+}

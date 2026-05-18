@@ -1,0 +1,1013 @@
+{
+  "sections": {
+    "slideshow_aRWpyL": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_item_48kmjp": {
+          "type": "_slide-item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/parallax-bg.jpg",
+            "url": "shopify:\/\/collections\/all",
+            "banner_target": false,
+            "color_scheme": "scheme-2",
+            "content_position_type": "container",
+            "position_x": 50,
+            "position_y": 50,
+            "content_position": "center",
+            "alignment": "center",
+            "position_x_mb": 50,
+            "position_y_mb": 50,
+            "content_position_mb": "center",
+            "alignment_mb": "center",
+            "overlay_content": false,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          },
+          "blocks": {
+            "text_TMeRrw": {
+              "type": "text",
+              "name": "Text",
+              "settings": {
+                "text": "<p>Lorem ipsum dolor sit<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "ffamily": "--f_family_2",
+                "text_size": "custom",
+                "line_height": "hdt-lh-1",
+                "font_weight": "light",
+                "text_color": "hdt-s-text",
+                "text_custom_color": "#000000",
+                "font_size_text_lg": 36,
+                "font_size_text": 20,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_g8kHK6": {
+              "type": "spacer",
+              "name": "Spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 25,
+                "space_md": 20,
+                "space": 20
+              },
+              "blocks": {}
+            },
+            "text_fgUDLq": {
+              "type": "text",
+              "name": "Text",
+              "settings": {
+                "text": "<p>BASEL PARALLAX DEMO<br\/>PREMIUM TEMPLATE<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "ffamily": "",
+                "text_size": "custom",
+                "line_height": "hdt-lh-1-2",
+                "font_weight": "bold",
+                "text_color": "hdt-s-text",
+                "text_custom_color": "#000000",
+                "font_size_text_lg": 56,
+                "font_size_text": 26,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_DAm4zR": {
+              "type": "spacer",
+              "name": "Spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 25,
+                "space_md": 15,
+                "space": 15
+              },
+              "blocks": {}
+            },
+            "text_bRknVj": {
+              "type": "text",
+              "name": "Text",
+              "settings": {
+                "text": "<p>Share information about your brand with your customers. Describe a product, <br\/>make announcements, or welcome customers to your store.<\/p>",
+                "hidden_br_mobile": true,
+                "hidden_on_mobile": true,
+                "ffamily": "",
+                "text_size": "custom",
+                "line_height": "",
+                "font_weight": "normal",
+                "text_color": "hdt-s-text",
+                "text_custom_color": "#000000",
+                "font_size_text_lg": 15,
+                "font_size_text": 14,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_nJqCdn": {
+              "type": "spacer",
+              "name": "Spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 30,
+                "space_md": 25,
+                "space": 15
+              },
+              "blocks": {}
+            },
+            "button_group_HhWMzp": {
+              "type": "_button_group",
+              "name": "Button group",
+              "settings": {
+                "vertical_btns": false,
+                "hidden_on_mobile": false
+              },
+              "blocks": {
+                "button_CfkcVp": {
+                  "type": "button",
+                  "settings": {
+                    "label": "EXPLORE MORE",
+                    "link": "shopify:\/\/collections\/all",
+                    "open_in_new_tab": false,
+                    "hidden_on_mobile": false,
+                    "ffamily": "",
+                    "btn_style": "hdt-btn-hover-accent",
+                    "boder_hover": false,
+                    "size": "m",
+                    "text_size": "hdt-text-base",
+                    "font_weight": "normal",
+                    "rounded": "",
+                    "padding_btn": 30,
+                    "min_width_btn": 100,
+                    "min_width_dt_btn": 100,
+                    "min_height_btn": 40
+                  },
+                  "blocks": {}
+                },
+                "button_Gjhp7x": {
+                  "type": "button",
+                  "name": "Button",
+                  "settings": {
+                    "label": "VIEW COLLECTIONS",
+                    "link": "shopify:\/\/collections",
+                    "open_in_new_tab": false,
+                    "hidden_on_mobile": false,
+                    "ffamily": "",
+                    "btn_style": "hdt-btn-outline-hover-accent",
+                    "boder_hover": false,
+                    "size": "m",
+                    "text_size": "hdt-text-base",
+                    "font_weight": "normal",
+                    "rounded": "",
+                    "padding_btn": 30,
+                    "min_width_btn": 100,
+                    "min_width_dt_btn": 100,
+                    "min_height_btn": 40
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "button_CfkcVp",
+                "button_Gjhp7x"
+              ]
+            }
+          },
+          "block_order": [
+            "text_TMeRrw",
+            "spacer_g8kHK6",
+            "text_fgUDLq",
+            "spacer_DAm4zR",
+            "text_bRknVj",
+            "spacer_nJqCdn",
+            "button_group_HhWMzp"
+          ]
+        },
+        "slide_item_AEaMNd": {
+          "type": "_slide-item",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/parallax-bg2.jpg",
+            "url": "shopify:\/\/collections\/all",
+            "banner_target": false,
+            "color_scheme": "scheme-2",
+            "content_position_type": "container",
+            "position_x": 50,
+            "position_y": 50,
+            "content_position": "center-end",
+            "alignment": "center",
+            "position_x_mb": 50,
+            "position_y_mb": 50,
+            "content_position_mb": "center",
+            "alignment_mb": "center",
+            "overlay_content": false,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          },
+          "blocks": {
+            "text_JXAm8W": {
+              "type": "text",
+              "name": "Text",
+              "settings": {
+                "text": "<p>Repellendus perferendis accusantium<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "ffamily": "--f_family_2",
+                "text_size": "custom",
+                "line_height": "hdt-lh-1",
+                "font_weight": "light",
+                "text_color": "hdt-s-text",
+                "text_custom_color": "#000000",
+                "font_size_text_lg": 36,
+                "font_size_text": 20,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_DqdLHV": {
+              "type": "spacer",
+              "name": "Spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 25,
+                "space_md": 25,
+                "space": 20
+              },
+              "blocks": {}
+            },
+            "text_LekWFG": {
+              "type": "text",
+              "name": "Text",
+              "settings": {
+                "text": "<p>FLEXIBLE STYLE THEME<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "ffamily": "",
+                "text_size": "custom",
+                "line_height": "hdt-lh-1-2",
+                "font_weight": "bold",
+                "text_color": "hdt-s-text",
+                "text_custom_color": "#000000",
+                "font_size_text_lg": 56,
+                "font_size_text": 26,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_yti6yR": {
+              "type": "spacer",
+              "name": "Spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 25,
+                "space_md": 15,
+                "space": 15
+              },
+              "blocks": {}
+            },
+            "text_pYnM67": {
+              "type": "text",
+              "name": "Text",
+              "settings": {
+                "text": "<p>Amet eius id tempore, obcaecati repellat, laudantium eaque corporis facilis totam, <br\/>officia quasi veritatis sit animi.<\/p>",
+                "hidden_br_mobile": true,
+                "hidden_on_mobile": true,
+                "ffamily": "",
+                "text_size": "custom",
+                "line_height": "",
+                "font_weight": "normal",
+                "text_color": "hdt-s-text",
+                "text_custom_color": "#000000",
+                "font_size_text_lg": 15,
+                "font_size_text": 14,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_WQ4h6x": {
+              "type": "spacer",
+              "name": "Spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 30,
+                "space_md": 25,
+                "space": 15
+              },
+              "blocks": {}
+            },
+            "button_group_tqfMNh": {
+              "type": "_button_group",
+              "name": "Button group",
+              "settings": {
+                "vertical_btns": false,
+                "hidden_on_mobile": false
+              },
+              "blocks": {
+                "button_cCCiwH": {
+                  "type": "button",
+                  "settings": {
+                    "label": "EXPLORE MORE",
+                    "link": "shopify:\/\/collections\/all",
+                    "open_in_new_tab": false,
+                    "hidden_on_mobile": false,
+                    "ffamily": "",
+                    "btn_style": "hdt-btn-hover-accent",
+                    "boder_hover": false,
+                    "size": "m",
+                    "text_size": "hdt-text-base",
+                    "font_weight": "normal",
+                    "rounded": "",
+                    "padding_btn": 30,
+                    "min_width_btn": 100,
+                    "min_width_dt_btn": 100,
+                    "min_height_btn": 40
+                  },
+                  "blocks": {}
+                },
+                "button_GqELkq": {
+                  "type": "button",
+                  "name": "Button",
+                  "settings": {
+                    "label": "VIEW PRODUCTS",
+                    "link": "shopify:\/\/collections\/all",
+                    "open_in_new_tab": false,
+                    "hidden_on_mobile": false,
+                    "ffamily": "",
+                    "btn_style": "hdt-btn-outline-hover-accent",
+                    "boder_hover": false,
+                    "size": "m",
+                    "text_size": "hdt-text-base",
+                    "font_weight": "normal",
+                    "rounded": "",
+                    "padding_btn": 30,
+                    "min_width_btn": 100,
+                    "min_width_dt_btn": 100,
+                    "min_height_btn": 40
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "button_cCCiwH",
+                "button_GqELkq"
+              ]
+            }
+          },
+          "block_order": [
+            "text_JXAm8W",
+            "spacer_DqdLHV",
+            "text_LekWFG",
+            "spacer_yti6yR",
+            "text_pYnM67",
+            "spacer_WQ4h6x",
+            "button_group_tqfMNh"
+          ]
+        }
+      },
+      "block_order": [
+        "slide_item_48kmjp",
+        "slide_item_AEaMNd"
+      ],
+      "custom_css": [
+        "[hdt-slider-dots] {--pag-bg-active: #fff; --pag-border: #fff; --pag-bg: rgba(255, 255, 255, 1);}"
+      ],
+      "name": "Slideshow",
+      "settings": {
+        "image_height": "full",
+        "fixed_height": 600,
+        "image_height_mb": "full",
+        "fixed_height_mb": 350,
+        "is_fade": true,
+        "loop": true,
+        "autoplay": 7,
+        "pauseOnHover": true,
+        "navUI": false,
+        "nav_visible": "hover",
+        "nav_style": "default",
+        "nav_shape": "default",
+        "nav_size": "large",
+        "nav_hide_mobile": false,
+        "dotUI": true,
+        "pag_style": "default",
+        "pag_position": "center",
+        "pag_rounded": true,
+        "pag_space": 10,
+        "pag_mgt": 30,
+        "only_show_mobile": false,
+        "pag_hide_mobile": false,
+        "sc_width": "hdt-w-full | hdt-w-full",
+        "colors_by_section": false,
+        "color_scheme": "scheme-2",
+        "background_opacity": 1,
+        "mg": "",
+        "mg_mb": ",,50px,",
+        "pd": "",
+        "pd_mb": ""
+      }
+    },
+    "hero_image_cyxKr6": {
+      "type": "hero_image",
+      "blocks": {
+        "heading_DwxhWt": {
+          "type": "heading",
+          "name": "Heading",
+          "settings": {
+            "heading": "<h2>BASEL PARALLAX IMAGES. <br\/>AMAZING EFFECT FOR <br\/>YOUR LANDING PAGE<\/h2>",
+            "hidden_br_mobile": true,
+            "hidden_on_mobile": false,
+            "line_height": "",
+            "ffamily": "",
+            "font_weight": "black",
+            "text_size": "text-custom",
+            "text_color": "hdt-s-text",
+            "font_size_text_lg": 40,
+            "font_size_text": 24,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_wdaWax": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 15,
+            "space_md": 15,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "text_e8RHiP": {
+          "type": "text",
+          "name": "Text",
+          "settings": {
+            "text": "<p>Cum rhoncus adipiscing a vestibulum blandit suspendisse a diam maecenas <br\/>habitant sit in pretium rutrum ac luctus duis vulputate parturient.<\/p>",
+            "hidden_br_mobile": true,
+            "hidden_on_mobile": false,
+            "ffamily": "",
+            "text_size": "custom",
+            "line_height": "",
+            "font_weight": "normal",
+            "text_color": "hdt-text-custom-color",
+            "text_custom_color": "#ececec",
+            "font_size_text_lg": 15,
+            "font_size_text": 14,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_XdFD6e": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 25,
+            "space_md": 15,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "button_YGKEHd": {
+          "type": "button",
+          "name": "Button",
+          "settings": {
+            "label": "VIEW MORE",
+            "link": "shopify:\/\/collections\/all",
+            "open_in_new_tab": false,
+            "hidden_on_mobile": false,
+            "ffamily": "",
+            "btn_style": "hdt-btn-hover-accent",
+            "boder_hover": false,
+            "size": "m",
+            "text_size": "hdt-text-base",
+            "font_weight": "normal",
+            "rounded": "",
+            "padding_btn": 30,
+            "min_width_btn": 100,
+            "min_width_dt_btn": 100,
+            "min_height_btn": 40
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_DwxhWt",
+        "spacer_wdaWax",
+        "text_e8RHiP",
+        "spacer_XdFD6e",
+        "button_YGKEHd"
+      ],
+      "name": "Hero Image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/7545260251_large_476e1149-bb76-4234-b014-3e086b4353b5.jpg",
+        "image_mb": "shopify:\/\/shop_images\/7545260251_large_476e1149-bb76-4234-b014-3e086b4353b5.jpg",
+        "link_img": "",
+        "target": false,
+        "image_height": "full",
+        "fixed_height": 860,
+        "image_height_mb": "full",
+        "fixed_height_mb": 450,
+        "image_behavior": "parallax",
+        "content_position_type": "container",
+        "position_x": 50,
+        "position_y": 50,
+        "content_position": "center-start",
+        "alignment": "left",
+        "position_x_mb": 50,
+        "position_y_mb": 50,
+        "content_position_mb": "center-start",
+        "alignment_mb": "left",
+        "overlay_content": false,
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "colors_by_section": true,
+        "color_scheme": "scheme-2",
+        "background_opacity": 0,
+        "sc_width": "hdt-w-full | hdt-w-full",
+        "hdt_background_parallax": false,
+        "mg": "",
+        "mg_mb": ",,30px,",
+        "pd": "",
+        "pd_mb": ""
+      }
+    },
+    "hero_image_M6FDbD": {
+      "type": "hero_image",
+      "blocks": {
+        "text_tgcky7": {
+          "type": "text",
+          "name": "Text",
+          "settings": {
+            "text": "<p>Premium Shopify theme<\/p>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "ffamily": "--f_family_2",
+            "text_size": "custom",
+            "line_height": "",
+            "font_weight": "normal",
+            "text_color": "hdt-s-text",
+            "text_custom_color": "#000",
+            "font_size_text_lg": 22,
+            "font_size_text": 16,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_RANTg3": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 5,
+            "space_md": 5,
+            "space": 5
+          },
+          "blocks": {}
+        },
+        "heading_DdHRXq": {
+          "type": "heading",
+          "name": "Heading",
+          "settings": {
+            "heading": "<h2>COLORFUL PICTURES<br\/> MAKE IMPRESSION<\/h2>",
+            "hidden_br_mobile": true,
+            "hidden_on_mobile": false,
+            "line_height": "",
+            "ffamily": "",
+            "font_weight": "black",
+            "text_size": "text-custom",
+            "text_color": "hdt-s-text",
+            "font_size_text_lg": 40,
+            "font_size_text": 24,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_9833Vi": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 15,
+            "space_md": 15,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "text_GTMhKA": {
+          "type": "text",
+          "name": "Text",
+          "settings": {
+            "text": "<p>Cum rhoncus adipiscing a vestibulum blandit suspendisse a diam maecenas <br\/>habitant sit in pretium rutrum ac luctus duis vulputate parturient.<\/p>",
+            "hidden_br_mobile": true,
+            "hidden_on_mobile": false,
+            "ffamily": "",
+            "text_size": "custom",
+            "line_height": "",
+            "font_weight": "normal",
+            "text_color": "hdt-text-custom-color",
+            "text_custom_color": "#ececec",
+            "font_size_text_lg": 15,
+            "font_size_text": 14,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_RcHRc9": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 25,
+            "space_md": 15,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "button_GeRTEX": {
+          "type": "button",
+          "name": "Button",
+          "settings": {
+            "label": "VIEW MORE",
+            "link": "shopify:\/\/collections\/all",
+            "open_in_new_tab": false,
+            "hidden_on_mobile": false,
+            "ffamily": "",
+            "btn_style": "hdt-btn-hover-accent",
+            "boder_hover": false,
+            "size": "m",
+            "text_size": "hdt-text-base",
+            "font_weight": "normal",
+            "rounded": "",
+            "padding_btn": 30,
+            "min_width_btn": 100,
+            "min_width_dt_btn": 100,
+            "min_height_btn": 40
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_tgcky7",
+        "spacer_RANTg3",
+        "heading_DdHRXq",
+        "spacer_9833Vi",
+        "text_GTMhKA",
+        "spacer_RcHRc9",
+        "button_GeRTEX"
+      ],
+      "name": "Hero Image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/7545260253_large3.jpg",
+        "link_img": "",
+        "target": false,
+        "image_height": "full",
+        "fixed_height": 860,
+        "image_height_mb": "full",
+        "fixed_height_mb": 450,
+        "image_behavior": "parallax",
+        "content_position_type": "container",
+        "position_x": 50,
+        "position_y": 50,
+        "content_position": "center-end",
+        "alignment": "left",
+        "position_x_mb": 50,
+        "position_y_mb": 50,
+        "content_position_mb": "center-start",
+        "alignment_mb": "left",
+        "overlay_content": false,
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "colors_by_section": true,
+        "color_scheme": "scheme-2",
+        "background_opacity": 0,
+        "sc_width": "hdt-w-full | hdt-w-full",
+        "hdt_background_parallax": false,
+        "mg": "",
+        "mg_mb": ",,30px,",
+        "pd": "",
+        "pd_mb": ""
+      }
+    },
+    "hero_image_bb4Wqb": {
+      "type": "hero_image",
+      "blocks": {
+        "text_KEy3VT": {
+          "type": "text",
+          "name": "Text",
+          "settings": {
+            "text": "<p>Fashion collection<\/p>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "ffamily": "--f_family_2",
+            "text_size": "custom",
+            "line_height": "",
+            "font_weight": "normal",
+            "text_color": "hdt-s-text",
+            "text_custom_color": "#000",
+            "font_size_text_lg": 22,
+            "font_size_text": 16,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_bVGdFM": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 5,
+            "space_md": 5,
+            "space": 5
+          },
+          "blocks": {}
+        },
+        "heading_zcYn7H": {
+          "type": "heading",
+          "name": "Heading",
+          "settings": {
+            "heading": "<h2>STYLED MODELS & <br\/>CREATIVE DESIGNERS<\/h2>",
+            "hidden_br_mobile": true,
+            "hidden_on_mobile": false,
+            "line_height": "",
+            "ffamily": "",
+            "font_weight": "black",
+            "text_size": "text-custom",
+            "text_color": "hdt-s-text",
+            "font_size_text_lg": 40,
+            "font_size_text": 24,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_WkRNV4": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 15,
+            "space_md": 15,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "text_9PnyJy": {
+          "type": "text",
+          "name": "Text",
+          "settings": {
+            "text": "<p>Cum rhoncus adipiscing a vestibulum blandit suspendisse a diam maecenas <br\/>habitant sit in pretium rutrum ac luctus duis vulputate parturient.<\/p>",
+            "hidden_br_mobile": true,
+            "hidden_on_mobile": false,
+            "ffamily": "",
+            "text_size": "custom",
+            "line_height": "",
+            "font_weight": "normal",
+            "text_color": "hdt-text-custom-color",
+            "text_custom_color": "#ececec",
+            "font_size_text_lg": 15,
+            "font_size_text": 14,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_x7KYMr": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 25,
+            "space_md": 15,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "button_DtaGNR": {
+          "type": "button",
+          "name": "Button",
+          "settings": {
+            "label": "VIEW MORE",
+            "link": "shopify:\/\/collections\/all",
+            "open_in_new_tab": false,
+            "hidden_on_mobile": false,
+            "ffamily": "",
+            "btn_style": "hdt-btn-hover-accent",
+            "boder_hover": false,
+            "size": "m",
+            "text_size": "hdt-text-base",
+            "font_weight": "normal",
+            "rounded": "",
+            "padding_btn": 30,
+            "min_width_btn": 100,
+            "min_width_dt_btn": 100,
+            "min_height_btn": 40
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_KEy3VT",
+        "spacer_bVGdFM",
+        "heading_zcYn7H",
+        "spacer_WkRNV4",
+        "text_9PnyJy",
+        "spacer_x7KYMr",
+        "button_DtaGNR"
+      ],
+      "name": "Hero Image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/boy-yellow2.jpg",
+        "image_mb": "shopify:\/\/shop_images\/boy-yellow2.jpg",
+        "link_img": "",
+        "target": false,
+        "image_height": "full",
+        "fixed_height": 860,
+        "image_height_mb": "full",
+        "fixed_height_mb": 450,
+        "image_behavior": "parallax",
+        "content_position_type": "container",
+        "position_x": 50,
+        "position_y": 50,
+        "content_position": "center-start",
+        "alignment": "left",
+        "position_x_mb": 50,
+        "position_y_mb": 50,
+        "content_position_mb": "center-start",
+        "alignment_mb": "left",
+        "overlay_content": false,
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "colors_by_section": true,
+        "color_scheme": "scheme-2",
+        "background_opacity": 0,
+        "sc_width": "hdt-w-full | hdt-w-full",
+        "hdt_background_parallax": false,
+        "mg": "",
+        "mg_mb": ",,30px,",
+        "pd": "",
+        "pd_mb": ""
+      }
+    },
+    "hero_image_JUzEkw": {
+      "type": "hero_image",
+      "blocks": {
+        "text_GkhbB4": {
+          "type": "text",
+          "name": "Text",
+          "settings": {
+            "text": "<p>Premium Shopify theme<\/p>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "ffamily": "--f_family_2",
+            "text_size": "custom",
+            "line_height": "",
+            "font_weight": "normal",
+            "text_color": "hdt-s-text",
+            "text_custom_color": "#000",
+            "font_size_text_lg": 22,
+            "font_size_text": 16,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_x3WfTY": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 5,
+            "space_md": 5,
+            "space": 5
+          },
+          "blocks": {}
+        },
+        "heading_JQ3cqj": {
+          "type": "heading",
+          "name": "Heading",
+          "settings": {
+            "heading": "<h2>INSPIRATION PICTURES <br\/>MAKE IMPRESSION<\/h2>",
+            "hidden_br_mobile": true,
+            "hidden_on_mobile": false,
+            "line_height": "",
+            "ffamily": "",
+            "font_weight": "black",
+            "text_size": "text-custom",
+            "text_color": "hdt-s-text",
+            "font_size_text_lg": 40,
+            "font_size_text": 24,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_GeNmTW": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 15,
+            "space_md": 15,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "text_jp4kFX": {
+          "type": "text",
+          "name": "Text",
+          "settings": {
+            "text": "<p>Cum rhoncus adipiscing a vestibulum blandit suspendisse a diam maecenas <br\/>habitant sit in pretium rutrum ac luctus duis vulputate parturient.<\/p>",
+            "hidden_br_mobile": true,
+            "hidden_on_mobile": false,
+            "ffamily": "",
+            "text_size": "custom",
+            "line_height": "",
+            "font_weight": "normal",
+            "text_color": "hdt-text-custom-color",
+            "text_custom_color": "#ececec",
+            "font_size_text_lg": 15,
+            "font_size_text": 14,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_UmtrMP": {
+          "type": "spacer",
+          "name": "Spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 25,
+            "space_md": 15,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "button_eXwyRV": {
+          "type": "button",
+          "name": "Button",
+          "settings": {
+            "label": "VIEW MORE",
+            "link": "shopify:\/\/collections\/all",
+            "open_in_new_tab": false,
+            "hidden_on_mobile": false,
+            "ffamily": "",
+            "btn_style": "hdt-btn-hover-accent",
+            "boder_hover": false,
+            "size": "m",
+            "text_size": "hdt-text-base",
+            "font_weight": "normal",
+            "rounded": "",
+            "padding_btn": 30,
+            "min_width_btn": 100,
+            "min_width_dt_btn": 100,
+            "min_height_btn": 40
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_GkhbB4",
+        "spacer_x3WfTY",
+        "heading_JQ3cqj",
+        "spacer_GeNmTW",
+        "text_jp4kFX",
+        "spacer_UmtrMP",
+        "button_eXwyRV"
+      ],
+      "name": "Hero Image",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/pink.jpg",
+        "image_mb": "shopify:\/\/shop_images\/pink.jpg",
+        "link_img": "",
+        "target": false,
+        "image_height": "full",
+        "fixed_height": 860,
+        "image_height_mb": "full",
+        "fixed_height_mb": 450,
+        "image_behavior": "parallax",
+        "content_position_type": "container",
+        "position_x": 50,
+        "position_y": 50,
+        "content_position": "center-end",
+        "alignment": "left",
+        "position_x_mb": 50,
+        "position_y_mb": 50,
+        "content_position_mb": "center-start",
+        "alignment_mb": "left",
+        "overlay_content": false,
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "colors_by_section": true,
+        "color_scheme": "scheme-2",
+        "background_opacity": 0,
+        "sc_width": "hdt-w-full | hdt-w-full",
+        "hdt_background_parallax": false,
+        "mg": "",
+        "mg_mb": ",,30px,",
+        "pd": "",
+        "pd_mb": ""
+      }
+    }
+  },
+  "order": [
+    "slideshow_aRWpyL",
+    "hero_image_cyxKr6",
+    "hero_image_M6FDbD",
+    "hero_image_bb4Wqb",
+    "hero_image_JUzEkw"
+  ]
+}

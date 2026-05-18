@@ -1,0 +1,517 @@
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": {
+    "footer_KwXhWr": {
+      "type": "footer",
+      "blocks": {
+        "footer_column_i9j4wX": {
+          "type": "_footer-column",
+          "name": "Footer Column",
+          "settings": {
+            "col_heading": "",
+            "hide_on_desktop": false,
+            "hide_on_mobile": false,
+            "only_mobile": true,
+            "sec_heading_size": "lg",
+            "font_size_text_lg": 16,
+            "font_size_text": 14,
+            "font_weight_text": "normal",
+            "letter_spacing_text": 0,
+            "space": 20,
+            "alignment": "center",
+            "alignment_mb": "center",
+            "colors_by_section": false,
+            "color_scheme": "",
+            "background_opacity": 1,
+            "width_lg": 100,
+            "width_md": 100,
+            "width": 100,
+            "mg": "",
+            "mg_mb": "",
+            "pd": "",
+            "pd_mb": ""
+          },
+          "blocks": {
+            "image_enr7t6": {
+              "type": "image",
+              "name": "Image",
+              "settings": {
+                "image": "shopify:\/\/shop_images\/logo-white.png",
+                "link": "",
+                "open_in_new_tab": false,
+                "img_effect": "none",
+                "b_effect": "none"
+              },
+              "blocks": {}
+            },
+            "socials_Dzxbjd": {
+              "type": "socials",
+              "name": "t:settings_schema.social-media.name",
+              "settings": {
+                "text_color": "hdt-s-text",
+                "type": "follow",
+                "share_facebook": false,
+                "share_x": false,
+                "share_pinterest": false,
+                "share_tumblr": false,
+                "share_telegram": false,
+                "share_email": false,
+                "share_whatsapp": false,
+                "socials_style": "default",
+                "socials_size": "small",
+                "bd_radius": 30,
+                "space_item": 10
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_enr7t6",
+            "socials_Dzxbjd"
+          ]
+        },
+        "footer_column_pA3QPh": {
+          "type": "_footer-column",
+          "settings": {
+            "col_heading": "OUR STORE",
+            "hide_on_desktop": false,
+            "hide_on_mobile": false,
+            "only_mobile": true,
+            "sec_heading_size": "lg",
+            "font_size_text_lg": 16,
+            "font_size_text": 14,
+            "font_weight_text": "bold",
+            "letter_spacing_text": 0,
+            "space": 20,
+            "alignment": "left",
+            "alignment_mb": "left",
+            "colors_by_section": false,
+            "color_scheme": "scheme-c9476b69-abc7-454f-a946-2d5a9f5f3a37",
+            "background_opacity": 1,
+            "width_lg": 16,
+            "width_md": 33,
+            "width": 100,
+            "mg": "",
+            "mg_mb": "",
+            "pd": "",
+            "pd_mb": ""
+          },
+          "blocks": {
+            "linklist_nb8JCG": {
+              "type": "_linklist",
+              "name": "Linklist",
+              "settings": {
+                "menu_inline": false,
+                "align": "left",
+                "align_mb": "left",
+                "menu": "our-stores",
+                "text_color": "hdt-text-secondary",
+                "text_size": "base",
+                "font_size_text_lg": 16,
+                "font_size_text": 14,
+                "letter_spacing_text": 0,
+                "effect": "none"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "linklist_nb8JCG"
+          ]
+        },
+        "footer_column_C3zLBR": {
+          "type": "_footer-column",
+          "settings": {
+            "col_heading": "INFORMATION",
+            "hide_on_desktop": false,
+            "hide_on_mobile": false,
+            "only_mobile": true,
+            "sec_heading_size": "lg",
+            "font_size_text_lg": 16,
+            "font_size_text": 14,
+            "font_weight_text": "bold",
+            "letter_spacing_text": 0,
+            "space": 20,
+            "alignment": "left",
+            "alignment_mb": "left",
+            "colors_by_section": false,
+            "color_scheme": "scheme-c9476b69-abc7-454f-a946-2d5a9f5f3a37",
+            "background_opacity": 1,
+            "width_lg": 16,
+            "width_md": 33,
+            "width": 100,
+            "mg": "",
+            "mg_mb": "",
+            "pd": "",
+            "pd_mb": ""
+          },
+          "blocks": {
+            "linklist_CcXA8n": {
+              "type": "_linklist",
+              "name": "Linklist",
+              "settings": {
+                "menu_inline": false,
+                "align": "left",
+                "align_mb": "left",
+                "menu": "our-store",
+                "text_color": "hdt-text-secondary",
+                "text_size": "base",
+                "font_size_text_lg": 16,
+                "font_size_text": 14,
+                "letter_spacing_text": 0,
+                "effect": "none"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "linklist_CcXA8n"
+          ]
+        },
+        "footer_column_3Dap6p": {
+          "type": "_footer-column",
+          "settings": {
+            "col_heading": "USEFUL LINKS",
+            "hide_on_desktop": false,
+            "hide_on_mobile": false,
+            "only_mobile": true,
+            "sec_heading_size": "lg",
+            "font_size_text_lg": 16,
+            "font_size_text": 14,
+            "font_weight_text": "bold",
+            "letter_spacing_text": 0,
+            "space": 20,
+            "alignment": "left",
+            "alignment_mb": "left",
+            "colors_by_section": false,
+            "color_scheme": "scheme-c9476b69-abc7-454f-a946-2d5a9f5f3a37",
+            "background_opacity": 1,
+            "width_lg": 16,
+            "width_md": 33,
+            "width": 100,
+            "mg": "",
+            "mg_mb": "",
+            "pd": "",
+            "pd_mb": ""
+          },
+          "blocks": {
+            "linklist_MQiaRD": {
+              "type": "_linklist",
+              "name": "Linklist",
+              "settings": {
+                "menu_inline": false,
+                "align": "left",
+                "align_mb": "left",
+                "menu": "useful-links",
+                "text_color": "hdt-text-secondary",
+                "text_size": "base",
+                "font_size_text_lg": 16,
+                "font_size_text": 14,
+                "letter_spacing_text": 0,
+                "effect": "none"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "linklist_MQiaRD"
+          ]
+        },
+        "footer_column_U4EkTn": {
+          "type": "_footer-column",
+          "settings": {
+            "col_heading": "FOOTER MENU",
+            "hide_on_desktop": false,
+            "hide_on_mobile": false,
+            "only_mobile": true,
+            "sec_heading_size": "lg",
+            "font_size_text_lg": 16,
+            "font_size_text": 14,
+            "font_weight_text": "bold",
+            "letter_spacing_text": 0,
+            "space": 20,
+            "alignment": "left",
+            "alignment_mb": "left",
+            "colors_by_section": false,
+            "color_scheme": "scheme-c9476b69-abc7-454f-a946-2d5a9f5f3a37",
+            "background_opacity": 1,
+            "width_lg": 16,
+            "width_md": 33,
+            "width": 100,
+            "mg": "",
+            "mg_mb": "",
+            "pd": "",
+            "pd_mb": ""
+          },
+          "blocks": {
+            "linklist_bwHA9w": {
+              "type": "_linklist",
+              "name": "Linklist",
+              "settings": {
+                "menu_inline": false,
+                "align": "left",
+                "align_mb": "left",
+                "menu": "footer-menu",
+                "text_color": "hdt-text-secondary",
+                "text_size": "base",
+                "font_size_text_lg": 16,
+                "font_size_text": 14,
+                "letter_spacing_text": 0,
+                "effect": "none"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "linklist_bwHA9w"
+          ]
+        },
+        "footer_column_dYTFqa": {
+          "type": "_footer-column",
+          "settings": {
+            "col_heading": "ABOUT THE STORE",
+            "hide_on_desktop": false,
+            "hide_on_mobile": false,
+            "only_mobile": true,
+            "sec_heading_size": "lg",
+            "font_size_text_lg": 16,
+            "font_size_text": 14,
+            "font_weight_text": "bold",
+            "letter_spacing_text": 0,
+            "space": 20,
+            "alignment": "left",
+            "alignment_mb": "left",
+            "colors_by_section": false,
+            "color_scheme": "scheme-c9476b69-abc7-454f-a946-2d5a9f5f3a37",
+            "background_opacity": 1,
+            "width_lg": 33,
+            "width_md": 66,
+            "width": 100,
+            "mg": "",
+            "mg_mb": "",
+            "pd": "",
+            "pd_mb": ""
+          },
+          "blocks": {
+            "text_pXNmzK": {
+              "type": "text",
+              "name": "Text",
+              "settings": {
+                "text": "<p>STORE - worldwide fashion store since 1978. We sell over 1000+ branded products on our web-site.<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "ffamily": "",
+                "text_size": "--",
+                "line_height": "",
+                "font_weight": "normal",
+                "text_color": "hdt-text-secondary",
+                "text_custom_color": "#000000",
+                "font_size_text_lg": 16,
+                "font_size_text": 14,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_3TaMNF": {
+              "type": "spacer",
+              "name": "Spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 20,
+                "space_md": 20,
+                "space": 20
+              },
+              "blocks": {}
+            },
+            "liquid_9pN9He": {
+              "type": "liquid",
+              "name": "Liquid - HTML",
+              "settings": {
+                "option_type": "liquid",
+                "page": "",
+                "text": "<i class=\"fa fa-location-arrow\" style=\"margin-right: 4px;\"><\/i>451 Wall Street, USA, New York",
+                "html": "<hdt-font-1>Share information about your brand with your customers.<\/hdt-font-1> <hdt-font-2>Describe a product, make announcements, or welcome customers to your store.<\/hdt-font-2>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "ffamily": "",
+                "text_size": "--",
+                "line_height": "",
+                "font_weight": "normal",
+                "text_color": "hdt-text-tertiary",
+                "font_size_text_lg": 16,
+                "font_size_text": 14,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_T7Tze8": {
+              "type": "spacer",
+              "name": "Spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 10,
+                "space_md": 10,
+                "space": 10
+              },
+              "blocks": {}
+            },
+            "liquid_xThh38": {
+              "type": "liquid",
+              "name": "Liquid - HTML",
+              "settings": {
+                "option_type": "liquid",
+                "page": "",
+                "text": "<i class=\"fa fa-mobile-screen\" style=\"margin-right: 4px;\"><\/i>Phone: (064) 332-1233",
+                "html": "<hdt-font-1>Share information about your brand with your customers.<\/hdt-font-1> <hdt-font-2>Describe a product, make announcements, or welcome customers to your store.<\/hdt-font-2>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "ffamily": "",
+                "text_size": "--",
+                "line_height": "",
+                "font_weight": "normal",
+                "text_color": "hdt-text-tertiary",
+                "font_size_text_lg": 16,
+                "font_size_text": 14,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_BQqnVi": {
+              "type": "spacer",
+              "name": "Spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 20,
+                "space_md": 20,
+                "space": 20
+              },
+              "blocks": {}
+            },
+            "payment_icons_wwaeKf": {
+              "type": "_payment_icons",
+              "name": "Payment Icons",
+              "settings": {
+                "svg": "amazon,american_express,apple_pay,bitcoin",
+                "height": 25,
+                "alignment": "left",
+                "alignment_mb": "center"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_pXNmzK",
+            "spacer_3TaMNF",
+            "liquid_9pN9He",
+            "spacer_T7Tze8",
+            "liquid_xThh38",
+            "spacer_BQqnVi",
+            "payment_icons_wwaeKf"
+          ]
+        }
+      },
+      "block_order": [
+        "footer_column_i9j4wX",
+        "footer_column_pA3QPh",
+        "footer_column_C3zLBR",
+        "footer_column_3Dap6p",
+        "footer_column_U4EkTn",
+        "footer_column_dYTFqa"
+      ],
+      "custom_css": [
+        ".hdt-media-wrapper > img,.hdt-media-wrapper > svg {max-width: 300px;}",
+        ".hdt-footer-heading-text {letter-spacing: 1.5px;}",
+        ".hdt-menu-list {gap: 8px;}"
+      ],
+      "settings": {
+        "full_width": false,
+        "mg": "",
+        "mg_mb": "",
+        "pd": "60px,,60px,",
+        "pd_mb": "56px,,56px,",
+        "colors_by_section": true,
+        "color_scheme": "scheme-2",
+        "background_opacity": 1
+      }
+    },
+    "footer_ziwVXA": {
+      "type": "footer",
+      "blocks": {
+        "footer_column_Xk9eJH": {
+          "type": "_footer-column",
+          "settings": {
+            "col_heading": "",
+            "hide_on_desktop": false,
+            "hide_on_mobile": false,
+            "only_mobile": false,
+            "sec_heading_size": "h4",
+            "font_size_text_lg": 16,
+            "font_size_text": 14,
+            "font_weight_text": "normal",
+            "letter_spacing_text": 0,
+            "space": 30,
+            "alignment": "center",
+            "alignment_mb": "center",
+            "colors_by_section": false,
+            "color_scheme": "",
+            "background_opacity": 1,
+            "width_lg": 100,
+            "width_md": 100,
+            "width": 100,
+            "mg": "",
+            "mg_mb": "",
+            "pd": "",
+            "pd_mb": ""
+          },
+          "blocks": {
+            "custom_liquid_7gTHbP": {
+              "type": "liquid",
+              "settings": {
+                "option_type": "liquid",
+                "page": "",
+                "text": "© {{ 'now' | date: '%Y'}} Created by<a class=\"t4s-secondary\" href=\"https:\/\/the4.co\/\" style=\"color: rgb(var(--color-accent));text-decoration: none;\"> The4 Studio<\/a>. Premium e-commerce themes.",
+                "html": "<hdt-font-1>Share information about your brand with your customers.<\/hdt-font-1> <hdt-font-2>Describe a product, make announcements, or welcome customers to your store.<\/hdt-font-2>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "ffamily": "",
+                "text_size": "base",
+                "line_height": "",
+                "font_weight": "normal",
+                "text_color": "hdt-text-secondary",
+                "font_size_text_lg": 16,
+                "font_size_text": 14,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "custom_liquid_7gTHbP"
+          ]
+        }
+      },
+      "block_order": [
+        "footer_column_Xk9eJH"
+      ],
+      "custom_css": [
+        ".hdt-footer-section {border-block-start: 1px solid rgb(var(--color-line-border));}",
+        "@media (max-width: 768px) {.hdt-row {text-align: center; }}"
+      ],
+      "settings": {
+        "full_width": false,
+        "mg": "",
+        "mg_mb": "",
+        "pd": "20px,,20px,",
+        "pd_mb": "15px,,15px,",
+        "colors_by_section": true,
+        "color_scheme": "scheme-2",
+        "background_opacity": 1
+      }
+    }
+  },
+  "order": [
+    "footer_KwXhWr",
+    "footer_ziwVXA"
+  ]
+}

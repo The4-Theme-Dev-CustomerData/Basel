@@ -1,0 +1,584 @@
+{
+  "name": "Header group",
+  "type": "header",
+  "sections": {
+    "header_ecommerce_yapEzd": {
+      "type": "header-ecommerce",
+      "blocks": {
+        "mega_block_html_n6aTgP": {
+          "type": "_mega_block_html",
+          "name": "Mega Block HTML",
+          "settings": {
+            "is_categories": false,
+            "title": "Home",
+            "mega_width": "full",
+            "mega_position": "bottom",
+            "mega_position_categories": "top",
+            "mega_custom_width": 1200,
+            "html": "",
+            "page": "demos",
+            "colors_by_block": true,
+            "color_scheme": "",
+            "background_opacity": 1
+          },
+          "blocks": {}
+        },
+        "mega_block_column_12_6Lj6NU": {
+          "type": "_mega_block_column_12",
+          "name": "Mega Block Column(12)",
+          "settings": {
+            "is_categories": false,
+            "title": "Shop",
+            "mega_menu_colors": "",
+            "mega_width": "container",
+            "mega_position": "center_on_screen",
+            "mega_position_categories": "top",
+            "mega_custom_width": 1600,
+            "item_spacing": 30,
+            "colors_by_block": true,
+            "color_scheme": "scheme-1",
+            "background_opacity": 1
+          },
+          "blocks": {
+            "multi_column_12_UkrdXQ": {
+              "type": "_multi_column_12",
+              "name": "Column 12",
+              "settings": {
+                "column_dk": "12",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "content_position": "auto",
+                "alignment": "left",
+                "rounded": "none",
+                "colors_by_block": false,
+                "color_scheme": "",
+                "background_opacity": 1,
+                "class_custom": ""
+              },
+              "blocks": {
+                "liquid_JdkKzC": {
+                  "type": "liquid",
+                  "name": "Liquid - HTML",
+                  "settings": {
+                    "option_type": "liquid",
+                    "page": "",
+                    "text": "<style>\n.hdt-border-split-end\n{\nwidth: min(90rem,100vw);\nmargin-inline: auto;\n}\n<\/style>",
+                    "html": "<hdt-font-1>Share information about your brand with your customers.<\/hdt-font-1> <hdt-font-2>Describe a product, make announcements, or welcome customers to your store.<\/hdt-font-2>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "ffamily": "",
+                    "text_size": "--",
+                    "line_height": "",
+                    "font_weight": "normal",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text": 14,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                },
+                "mega_link_list_rg8NmE": {
+                  "type": "_mega_link-list",
+                  "name": "Mega Link List",
+                  "settings": {
+                    "is_categories": false,
+                    "title": "Shop",
+                    "linklist": ""
+                  },
+                  "blocks": {}
+                },
+                "spacer_nfMgVn": {
+                  "type": "spacer",
+                  "name": "Spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "row_UXUGRL": {
+                  "type": "row",
+                  "name": "1. Multicolumn",
+                  "settings": {
+                    "col": "hdt-flex-cols-1",
+                    "col_md": "md:hdt-flex-cols-2",
+                    "col_xl": "lg:hdt-flex-cols-4",
+                    "space_items": "x",
+                    "class_custom": "hdt-border-split-end"
+                  },
+                  "blocks": {
+                    "column_C9PTNP": {
+                      "type": "_column",
+                      "settings": {
+                        "color_scheme": "",
+                        "colors_by_block": false,
+                        "class_custom": ""
+                      },
+                      "blocks": {
+                        "liquid_q66cUT": {
+                          "type": "liquid",
+                          "name": "Liquid - HTML",
+                          "settings": {
+                            "option_type": "liquid",
+                            "page": "",
+                            "text": "<i class=\"fa fa-truck\" style=\"margin-right: 7px;font-size: 14px;\"><\/i>Free Shipping",
+                            "html": "<hdt-font-1>Share information about your brand with your customers.<\/hdt-font-1> <hdt-font-2>Describe a product, make announcements, or welcome customers to your store.<\/hdt-font-2>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "xl",
+                            "line_height": "",
+                            "font_weight": "semibold",
+                            "text_color": "hdt-s-text",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_4XMxfJ": {
+                          "type": "text",
+                          "name": "Text",
+                          "settings": {
+                            "text": "<p>Free for $50+ orders<\/p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "--",
+                            "line_height": "",
+                            "font_weight": "normal",
+                            "text_color": "hdt-text-secondary",
+                            "text_custom_color": "#000000",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "liquid_q66cUT",
+                        "text_4XMxfJ"
+                      ]
+                    },
+                    "column_VP4KwL": {
+                      "type": "_column",
+                      "settings": {
+                        "color_scheme": "",
+                        "colors_by_block": false,
+                        "class_custom": ""
+                      },
+                      "blocks": {
+                        "liquid_bTd4mT": {
+                          "type": "liquid",
+                          "name": "Liquid - HTML",
+                          "settings": {
+                            "option_type": "liquid",
+                            "page": "",
+                            "text": "<i class=\"fa fa-phone\" style=\"margin-right: 7px;font-size: 14px;\"><\/i>Buyer Support",
+                            "html": "<hdt-font-1>Share information about your brand with your customers.<\/hdt-font-1> <hdt-font-2>Describe a product, make announcements, or welcome customers to your store.<\/hdt-font-2>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "xl",
+                            "line_height": "",
+                            "font_weight": "semibold",
+                            "text_color": "hdt-s-text",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_aVwmaF": {
+                          "type": "text",
+                          "name": "Text",
+                          "settings": {
+                            "text": "<p>Get in touch 24\/7<\/p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "--",
+                            "line_height": "",
+                            "font_weight": "normal",
+                            "text_color": "hdt-text-secondary",
+                            "text_custom_color": "#000000",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "liquid_bTd4mT",
+                        "text_aVwmaF"
+                      ]
+                    },
+                    "column_iycLjX": {
+                      "type": "_column",
+                      "settings": {
+                        "color_scheme": "",
+                        "colors_by_block": false,
+                        "class_custom": ""
+                      },
+                      "blocks": {
+                        "liquid_e9aYVe": {
+                          "type": "liquid",
+                          "name": "Liquid - HTML",
+                          "settings": {
+                            "option_type": "liquid",
+                            "page": "",
+                            "text": "<i class=\"fa fa-shield\" style=\"margin-right: 7px;font-size: 14px;\"><\/i>Total Security",
+                            "html": "<hdt-font-1>Share information about your brand with your customers.<\/hdt-font-1> <hdt-font-2>Describe a product, make announcements, or welcome customers to your store.<\/hdt-font-2>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "xl",
+                            "line_height": "",
+                            "font_weight": "semibold",
+                            "text_color": "hdt-s-text",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_xbX6Tf": {
+                          "type": "text",
+                          "name": "Text",
+                          "settings": {
+                            "text": "<p>Secure checkout<\/p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "--",
+                            "line_height": "",
+                            "font_weight": "normal",
+                            "text_color": "hdt-text-secondary",
+                            "text_custom_color": "#000000",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "liquid_e9aYVe",
+                        "text_xbX6Tf"
+                      ]
+                    },
+                    "column_GpfYmr": {
+                      "type": "_column",
+                      "settings": {
+                        "color_scheme": "",
+                        "colors_by_block": false,
+                        "class_custom": ""
+                      },
+                      "blocks": {
+                        "liquid_Jc6geq": {
+                          "type": "liquid",
+                          "name": "Liquid - HTML",
+                          "settings": {
+                            "option_type": "liquid",
+                            "page": "",
+                            "text": "<i class=\"fa fa-reply\" style=\"margin-right: 7px;font-size: 14px;\"><\/i>RETURN POLICY",
+                            "html": "<hdt-font-1>Share information about your brand with your customers.<\/hdt-font-1> <hdt-font-2>Describe a product, make announcements, or welcome customers to your store.<\/hdt-font-2>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "xl",
+                            "line_height": "",
+                            "font_weight": "semibold",
+                            "text_color": "hdt-s-text",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_iYpGij": {
+                          "type": "text",
+                          "name": "Text",
+                          "settings": {
+                            "text": "<p>14 days ago<\/p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "ffamily": "",
+                            "text_size": "--",
+                            "line_height": "",
+                            "font_weight": "normal",
+                            "text_color": "hdt-text-secondary",
+                            "text_custom_color": "#000000",
+                            "font_size_text_lg": 16,
+                            "font_size_text": 14,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "liquid_Jc6geq",
+                        "text_iYpGij"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "column_C9PTNP",
+                    "column_VP4KwL",
+                    "column_iycLjX",
+                    "column_GpfYmr"
+                  ]
+                }
+              },
+              "block_order": [
+                "liquid_JdkKzC",
+                "mega_link_list_rg8NmE",
+                "spacer_nfMgVn",
+                "row_UXUGRL"
+              ]
+            },
+            "multi_column_12_mgWKdd": {
+              "type": "_multi_column_12",
+              "name": "Column 12",
+              "disabled": true,
+              "settings": {
+                "column_dk": "2",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "content_position": "auto",
+                "alignment": "center",
+                "rounded": "none",
+                "colors_by_block": false,
+                "color_scheme": "",
+                "background_opacity": 1,
+                "class_custom": ""
+              },
+              "blocks": {
+                "product_carousel_rMbnrX": {
+                  "type": "product-carousel",
+                  "name": "Product carousel",
+                  "settings": {
+                    "collection": "featured-products",
+                    "products_count": 4,
+                    "product_list": [],
+                    "pr_border": "none",
+                    "col_dk": "1",
+                    "col_tb": "1",
+                    "col_mb": "1",
+                    "col_column": "1",
+                    "space_items": "x",
+                    "pagination": false,
+                    "paginate_pos": "center",
+                    "dis_pagination": 30,
+                    "btn_label": "",
+                    "btn_style": "",
+                    "size": "m",
+                    "text_size": "hdt-text-base",
+                    "btn_fw": "medium",
+                    "rounded": "",
+                    "loop": false,
+                    "hdt_slide_center": false,
+                    "autoplay": 0,
+                    "pauseOnHover": false,
+                    "navUI": false,
+                    "nav_position": "default",
+                    "nav_visible": "always",
+                    "nav_style": "default",
+                    "nav_shape": "default",
+                    "nav_size": "small",
+                    "nav_hide_mobile": false,
+                    "dotUI": true,
+                    "pag_style": "full",
+                    "pag_rounded": true,
+                    "pag_space": 10,
+                    "pag_mgt": 10,
+                    "only_show_mobile": false,
+                    "pag_hide_mobile": false
+                  },
+                  "blocks": {
+                    "collection_card-product_carousel": {
+                      "type": "_card-product",
+                      "static": true,
+                      "settings": {
+                        "product": "{{ closest.product }}",
+                        "product_des": "quick",
+                        "image_ratio": "adapt_image",
+                        "image_size": true,
+                        "pr_card_alignment": "left",
+                        "show_vendor": false,
+                        "use_countdown": false
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": []
+                }
+              },
+              "block_order": [
+                "product_carousel_rMbnrX"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_12_UkrdXQ",
+            "multi_column_12_mgWKdd"
+          ]
+        },
+        "mega_block_page_iBR9Pi": {
+          "type": "_mega_block_page",
+          "name": "Mega Block Page",
+          "settings": {
+            "is_categories": false,
+            "title": "Pages",
+            "mega_width": "custom",
+            "mega_position": "bottom",
+            "mega_position_categories": "top",
+            "mega_custom_width": 1200,
+            "colors_by_block": true,
+            "color_scheme": "",
+            "background_opacity": 1
+          },
+          "blocks": {}
+        },
+        "mega_block_column_12_HznMBp": {
+          "type": "_mega_block_column_12",
+          "name": "Mega Block Column(12)",
+          "settings": {
+            "is_categories": false,
+            "title": "Features",
+            "mega_menu_colors": "",
+            "mega_width": "container",
+            "mega_position": "bottom",
+            "mega_position_categories": "top",
+            "mega_custom_width": 1000,
+            "item_spacing": 30,
+            "colors_by_block": true,
+            "color_scheme": "",
+            "background_opacity": 1
+          },
+          "blocks": {
+            "multi_column_12_P7RCJV": {
+              "type": "_multi_column_12",
+              "name": "Column 12",
+              "settings": {
+                "column_dk": "10",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "content_position": "auto",
+                "alignment": "center",
+                "rounded": "none",
+                "colors_by_block": false,
+                "color_scheme": "scheme-1",
+                "background_opacity": 1,
+                "class_custom": ""
+              },
+              "blocks": {
+                "mega_link_list_HQdkNC": {
+                  "type": "_mega_link-list",
+                  "name": "Mega Link List",
+                  "settings": {
+                    "is_categories": false,
+                    "title": "Features",
+                    "linklist": ""
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "mega_link_list_HQdkNC"
+              ]
+            },
+            "multi_column_12_mEE6Yx": {
+              "type": "_multi_column_12",
+              "name": "Column 12",
+              "settings": {
+                "column_dk": "2",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "content_position": "auto",
+                "alignment": "center",
+                "rounded": "none",
+                "background_image": "shopify:\/\/shop_images\/menu-baner-1.jpg",
+                "colors_by_block": false,
+                "color_scheme": "",
+                "background_opacity": 1,
+                "class_custom": "banner-expan"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "multi_column_12_P7RCJV",
+            "multi_column_12_mEE6Yx"
+          ]
+        },
+        "menu_mobile": {
+          "type": "_menu_mobile",
+          "static": true,
+          "settings": {
+            "main_menu_mobile": "",
+            "menu_categories": "car-categories",
+            "only_click_icon": false,
+            "header_mobile_colors": "scheme-2",
+            "note_mobile": "<span class=\"hdt-inline-flex hdt-text-base\" style=\"margin-bottom: 10px\">Need help ? <\/span><span class=\"hdt-flex hdt-flex-col hdt-text-base\" style=\"line-height: 24px;\"><span>Email: <b>info@fashionshop.com<\/b><\/span><span>Phone: <b>(212) 555-1234<\/b><\/span><\/span>"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "mega_block_html_n6aTgP",
+        "mega_block_column_12_6Lj6NU",
+        "mega_block_page_iBR9Pi",
+        "mega_block_column_12_HznMBp"
+      ],
+      "custom_css": [
+        "@media (width > 1150px) {.hdt-container {max-width: 95%; }}",
+        "#hdt-nav-ul .hdt-menu-link:not(:hover) .hdt-menu-item-arrow {color: inherit;}",
+        "shopify-account::part(signed-out-avatar){color: #fff;}"
+      ],
+      "name": "Header e-commerce",
+      "settings": {
+        "sc_width": "hdt-w-full | hdt-container",
+        "header_height": 95,
+        "logo": "shopify:\/\/shop_images\/logo-basel.svg",
+        "logo_width": 195,
+        "header_colors": "",
+        "main_menu": "",
+        "lazy_mn": true,
+        "menu_size": "base",
+        "menu_weight": "normal",
+        "text_transform": true,
+        "dropdown_arrow": true,
+        "spacing_nav": 20,
+        "open_event": "hover",
+        "header_menu_colors": "",
+        "h_icon": "basel",
+        "hover_icon": "1",
+        "enabled_search": true,
+        "type_user": "text",
+        "enabled_wishlist": true,
+        "enabled_cart": true,
+        "cart_des": "5",
+        "logo_width_mb": 195,
+        "header_height_mb": 60,
+        "header_transparent": true,
+        "logo_transparent": "shopify:\/\/shop_images\/logo-white.png",
+        "header_transparent_colors": "scheme-2",
+        "background_opacity_transparent": 0.2,
+        "header_space_top": 0,
+        "header_space_top_mobile": 0,
+        "sticky_type": "on_scroll_up",
+        "header_sticky_colors": "",
+        "background_opacity_sticky": 1,
+        "sticky_glass": false
+      }
+    }
+  },
+  "order": [
+    "header_ecommerce_yapEzd"
+  ]
+}
